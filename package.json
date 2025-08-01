@@ -9,6 +9,9 @@
     "ios:install": "cd ios && pod install && cd ..",
     "lint": "eslint .",
     "start": "react-native start",
+    "adb": "adb reverse tcp:8081 tcp:8081",
+    "adb:devices": "adb devices",
+    "adb:logcat": "adb logcat",
     "test": "jest"
   },
   "dependencies": {
