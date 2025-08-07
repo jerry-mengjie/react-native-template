@@ -1,6 +1,6 @@
-### 使用 node v22 安装依赖
+### 基于 node v20 安装依赖
 
-nvm use 22
+nvm use 20
 yarn install
 
 ### 运行 android
